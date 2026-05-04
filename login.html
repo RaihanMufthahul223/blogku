@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      .font-inter {
+        font-family: "Inter", sans-serif;
+      }
+      .font-serif {
+        font-family: "Playfair Display", serif;
+      }
+      .bg-nebula {
+        background:
+          radial-gradient(circle at 20% 30%, #4f46e5 0%, transparent 50%),
+          radial-gradient(circle at 80% 70%, #ec4899 0%, transparent 50%),
+          radial-gradient(circle at 50% 50%, #1e1b4b 100%);
+      }
+      .glass-effect {
+        background: rgba(255, 255, 255, 0.03);
+        backdrop-filter: blur(20px);
+        border: 1px solid rgba(255, 255, 255, 0.1);
+      }
+    </style>
+  </head>
+  <body class="font-inter bg-slate-950 text-white overflow-hidden">
+    <div class="flex min-h-screen">
+      <!-- Left Side: Visual Experience (The "Catchy" Part) -->
+      <div
+        class="hidden lg:flex w-1/2 bg-nebula relative items-center justify-center p-20 overflow-hidden"
+      >
+        <!-- Decorative Elements -->
+        <div
+          class="absolute w-[500px] h-[500px] bg-indigo-500/20 rounded-full blur-[120px] animate-pulse"
+        ></div>
+
+        <div class="relative z-10 max-w-lg">
+          <h2 class="font-serif italic text-7xl mb-6 leading-tight">
+            Where <span class="text-indigo-400">code</span> meets the
+            <span class="text-pink-400">stars.</span>
+          </h2>
+          <p class="text-indigo-200/60 text-lg leading-relaxed mb-8">
+            Ruang kendali kreatif untuk mengeksplorasi algoritma, tekstur musik
+            shoegaze, dan narasi fantasi.
+          </p>
+
+          <!-- Small Project Badge -->
+          <div
+            class="inline-flex items-center space-x-3 glass-effect px-5 py-3 rounded-2xl"
+          >
+            <div class="w-2 h-2 bg-green-400 rounded-full animate-ping"></div>
+            <span class="text-xs font-bold tracking-widest uppercase"
+              >System Online: v3.0.26</span
+            >
+          </div>
+        </div>
+
+        <!-- Footer Left -->
+        <div
+          class="absolute bottom-10 left-10 opacity-30 text-[10px] tracking-[0.5em] uppercase"
+        >
+          Celestial Interface System
+        </div>
+      </div>
+
+      <!-- Right Side: Clean Login Form -->
+      <div
+        class="w-full lg:w-1/2 bg-white flex items-center justify-center p-8 lg:p-24"
+      >
+        <div class="w-full max-w-sm">
+          <div class="mb-12">
+            <h1
+              class="text-4xl font-extrabold tracking-tighter text-slate-900 uppercase"
+            >
+              BLOG<span class="text-indigo-600">KU.</span>
+            </h1>
+            <p class="text-slate-400 mt-2">
+              Masuk untuk mengelola semesta digitalmu.
+            </p>
+          </div>
+
+          <form action="#" class="space-y-5">
+            <div>
+              <label
+                class="block text-[10px] font-black text-slate-400 uppercase tracking-[0.2em] mb-2"
+                >Access Key (Email)</label
+              >
+              <input
+                type="email"
+                class="w-full px-6 py-4 bg-slate-50 border border-slate-100 rounded-2xl text-slate-900 outline-none focus:ring-2 focus:ring-indigo-500/20 focus:border-indigo-500 transition-all placeholder:text-slate-300"
+                placeholder="raihan@needle.co"
+              />
+            </div>
+
+            <div>
+              <div class="flex justify-between mb-2">
+                <label
+                  class="text-[10px] font-black text-slate-400 uppercase tracking-[0.2em]"
+                  >Password</label
+                >
+                <a
+                  href="#"
+                  class="text-[10px] font-bold text-indigo-600 uppercase tracking-wider hover:underline"
+                  >Forgot?</a
+                >
+              </div>
+              <input
+                type="password"
+                class="w-full px-6 py-4 bg-slate-50 border border-slate-100 rounded-2xl text-slate-900 outline-none focus:ring-2 focus:ring-indigo-500/20 focus:border-indigo-500 transition-all placeholder:text-slate-300"
+                placeholder="••••••••"
+              />
+            </div>
+
+            <div class="pt-4">
+              <button
+                class="w-full bg-indigo-600 text-white py-5 rounded-2xl font-bold shadow-2xl shadow-indigo-200 hover:bg-slate-900 hover:shadow-none transition-all duration-500 transform hover:-translate-y-1"
+              >
+                Initialize Session
+              </button>
+            </div>
+          </form>
+
+          <div class="mt-12 pt-8 border-t border-slate-50 text-center">
+            <p class="text-sm text-slate-400">
+              Belum punya akun?
+              <a
+                href="#"
+                class="text-slate-900 font-bold hover:text-indigo-600 transition"
+                >Register</a
+              >
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="bg-[#fbfcfd] font-['Inter'] antialiased">
+    <div class="flex min-h-screen">
+      <!-- Sidebar (Sama seperti Dashboard) -->
+      <aside
+        class="w-72 bg-white border-r border-slate-100 p-8 hidden lg:flex flex-col"
+      >
+        <div class="mb-12">
+          <span
+            class="text-2xl font-extrabold tracking-tighter text-indigo-950 uppercase"
+            >BLOG<span class="text-indigo-500">KU</span></span
+          >
+        </div>
+        <nav class="flex-1 space-y-2">
+          <a
+            href="dashboard.html"
+            class="flex items-center space-x-3 text-slate-500 hover:bg-slate-50 px-4 py-3 rounded-2xl font-medium transition"
+            ><span>Dashboard</span></a
+          >
+          <a
+            href="#"
+            class="flex items-center space-x-3 bg-indigo-50 text-indigo-600 px-4 py-3 rounded-2xl font-bold transition"
+            ><span>Manage Posts</span></a
+          >
+          <a
+            href="media.html"
+            class="flex items-center space-x-3 text-slate-500 hover:bg-slate-50 px-4 py-3 rounded-2xl font-medium transition"
+            ><span>Media Library</span></a
+          >
+        </nav>
+      </aside>
+
+      <!-- Main Content -->
+      <main class="flex-1 p-10">
+        <header
+          class="flex flex-col md:flex-row justify-between items-start md:items-center mb-10 gap-4"
+        >
+          <div>
+            <h2 class="text-3xl font-extrabold text-slate-900">Manage Posts</h2>
+            <p class="text-slate-500 mt-1">Total 42 artikel telah terbit.</p>
+          </div>
+          <div class="flex gap-3">
+            <input
+              type="text"
+              placeholder="Search articles..."
+              class="px-5 py-3 bg-white border border-slate-100 rounded-2xl text-sm focus:ring-2 focus:ring-indigo-500 outline-none w-64 shadow-sm"
+            />
+            <a
+              href="new-post.html"
+              class="bg-slate-900 text-white px-6 py-3 rounded-2xl font-bold hover:bg-indigo-600 transition shadow-lg shadow-indigo-100"
+              >+ New Article</a
+            >
+          </div>
+        </header>
+
+        <!-- Filter Chips -->
+        <div class="flex gap-3 mb-8 overflow-x-auto pb-2">
+          <button
+            class="px-5 py-2 bg-slate-900 text-white rounded-full text-xs font-bold"
+          >
+            All
+          </button>
+          <button
+            class="px-5 py-2 bg-white border border-slate-100 text-slate-500 rounded-full text-xs font-bold hover:bg-slate-50"
+          >
+            Published
+          </button>
+          <button
+            class="px-5 py-2 bg-white border border-slate-100 text-slate-500 rounded-full text-xs font-bold hover:bg-slate-50"
+          >
+            Drafts
+          </button>
+          <button
+            class="px-5 py-2 bg-white border border-slate-100 text-slate-500 rounded-full text-xs font-bold hover:bg-slate-50"
+          >
+            Archived
+          </button>
+        </div>
+
+        <!-- Table -->
+        <div
+          class="bg-white rounded-[32px] border border-slate-100 shadow-sm overflow-hidden"
+        >
+          <table class="w-full text-left">
+            <thead class="bg-slate-50/50 border-b border-slate-50">
+              <tr>
+                <th
+                  class="p-6 text-xs font-bold text-slate-400 uppercase tracking-widest"
+                >
+                  Article Title
+                </th>
+                <th
+                  class="p-6 text-xs font-bold text-slate-400 uppercase tracking-widest"
+                >
+                  Category
+                </th>
+                <th
+                  class="p-6 text-xs font-bold text-slate-400 uppercase tracking-widest text-center"
+                >
+                  Views
+                </th>
+                <th
+                  class="p-6 text-xs font-bold text-slate-400 uppercase tracking-widest"
+                >
+                  Status
+                </th>
+                <th
+                  class="p-6 text-xs font-bold text-slate-400 uppercase tracking-widest"
+                >
+                  Action
+                </th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-50">
+              <tr class="hover:bg-slate-50/30 transition">
+                <td class="p-6">
+                  <p class="font-bold text-slate-700 leading-tight">
+                    Navigating Cosmic Voids: An Astronomy Guide
+                  </p>
+                  <p class="text-xs text-slate-400 mt-1">Updated 2 hours ago</p>
+                </td>
+                <td class="p-6 text-sm text-slate-500">Astronomy</td>
+                <td class="p-6 text-sm text-center font-bold text-slate-700">
+                  1,240
+                </td>
+                <td class="p-6">
+                  <span
+                    class="bg-green-100 text-green-700 px-3 py-1 rounded-full text-[10px] font-bold uppercase"
+                    >Published</span
+                  >
+                </td>
+                <td class="p-6 text-sm space-x-4 font-bold">
+                  <button class="text-indigo-500">Edit</button
+                  ><button class="text-red-400">Delete</button>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </main>
+    </div>
+  </body>
+</html>

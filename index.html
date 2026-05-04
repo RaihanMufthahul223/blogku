@@ -1,0 +1,362 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Playfair+Display:ital,wght@0,700;1,700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      .font-inter {
+        font-family: "Inter", sans-serif;
+      }
+      .font-serif {
+        font-family: "Playfair Display", serif;
+      }
+      .bg-nebula-dark {
+        background:
+          radial-gradient(circle at 80% 20%, #4f46e5 0%, transparent 40%),
+          radial-gradient(circle at 10% 80%, #ec4899 0%, transparent 40%),
+          #0f172a;
+      }
+      .glass-card {
+        background: rgba(255, 255, 255, 0.03);
+        backdrop-filter: blur(20px);
+        border: 1px solid rgba(255, 255, 255, 0.08);
+      }
+      .nebula-text {
+        background: linear-gradient(to right, #818cf8, #f472b6);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+      }
+    </style>
+  </head>
+  <body class="font-inter bg-slate-50 text-slate-900 antialiased">
+    <!-- Header Section (Nebula Theme) -->
+    <!-- Perbaikan Header Section -->
+    <header
+      class="bg-nebula-dark text-white min-h-screen relative overflow-hidden flex flex-col"
+    >
+      <!-- Navbar (Tetap sama) -->
+      <nav class="relative z-30 border-b border-white/10">
+        <div
+          class="container mx-auto px-8 py-6 flex justify-between items-center"
+        >
+          <span class="text-2xl font-extrabold tracking-tighter uppercase"
+            >BLOG<span class="text-indigo-400">KU.</span></span
+          >
+          <div
+            class="hidden md:flex space-x-10 text-[10px] font-black uppercase tracking-[0.3em] opacity-70"
+          >
+            <a href="#" class="hover:text-indigo-400 transition">Journal</a>
+            <a href="#" class="hover:text-indigo-400 transition">Projects</a>
+            <a href="#" class="hover:text-indigo-400 transition">About</a>
+          </div>
+          <a
+            href="login.html"
+            class="px-6 py-2.5 rounded-full text-xs font-bold border border-white/20 hover:bg-white hover:text-slate-900 transition"
+          >
+            System Access
+          </a>
+        </div>
+      </nav>
+
+      <!-- Hero Content (Diberi pb-48 agar teks aman dari tindihan kartu) -->
+      <div
+        class="container mx-auto px-8 flex-1 flex flex-col justify-center relative z-10 pb-48"
+      >
+        <div class="max-w-4xl">
+          <div
+            class="inline-flex items-center space-x-3 mb-8 glass-card px-4 py-2 rounded-full"
+          >
+            <div
+              class="w-1.5 h-1.5 bg-indigo-400 rounded-full animate-pulse"
+            ></div>
+            <span
+              class="text-[10px] font-bold tracking-[0.2em] uppercase text-indigo-200"
+              >Personal Log: May 2026</span
+            >
+          </div>
+          <h1
+            class="text-7xl md:text-9xl font-extrabold tracking-tighter leading-none mb-6"
+          >
+            Digital <br />
+            <span class="font-serif italic nebula-text">Observatory.</span>
+          </h1>
+          <!-- Teks ini sekarang punya ruang aman -->
+          <p
+            class="text-xl text-indigo-100/60 max-w-xl leading-relaxed font-light"
+          >
+            Mendokumentasikan resonansi antara pengembangan perangkat lunak,
+            estetika shoegaze, dan eksplorasi kosmik.
+          </p>
+        </div>
+      </div>
+
+      <!-- Scroll Indicator (Tetap sama) -->
+      <div
+        class="absolute bottom-32 left-1/2 -translate-x-1/2 opacity-20 text-[10px] tracking-[0.5em] uppercase animate-bounce"
+      >
+        Scroll to explore
+      </div>
+    </header>
+
+    <!-- Content Section (Clean & Balanced) -->
+    <main class="container mx-auto px-8 -mt-20 relative z-20 pb-32">
+      <!-- Featured Bento Grid -->
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-6">
+        <!-- Big Featured Card -->
+        <article
+          class="md:col-span-8 bg-white rounded-[40px] shadow-2xl shadow-indigo-100/50 overflow-hidden border border-slate-100 group"
+        >
+          <div class="aspect-video bg-slate-900 overflow-hidden relative">
+            <!-- Simulasi Gambar Pixel Art/Nebula -->
+            <div
+              class="absolute inset-0 bg-gradient-to-br from-indigo-500/20 to-purple-600/20"
+            ></div>
+            <div
+              class="absolute inset-0 flex items-center justify-center text-white/5 font-serif text-9xl italic font-black"
+            >
+              IMG
+            </div>
+          </div>
+          <div class="p-12">
+            <div class="flex items-center space-x-4 mb-6">
+              <span
+                class="text-[10px] font-black text-indigo-500 uppercase tracking-widest"
+                >Featured Story</span
+              >
+              <div class="h-[1px] w-12 bg-slate-100"></div>
+            </div>
+            <h2
+              class="text-4xl font-extrabold text-slate-900 mb-4 group-hover:text-indigo-600 transition-colors"
+            >
+              Membangun Ekosistem CMS dengan PHP Vanilla & PDO
+            </h2>
+            <p class="text-slate-500 leading-relaxed mb-8 text-lg">
+              Sebuah catatan teknis tentang bagaimana fundamental tetap menjadi
+              landasan terkuat di tengah gempuran framework modern.
+            </p>
+            <a
+              href="#"
+              class="inline-flex items-center space-x-2 font-bold text-slate-900 hover:text-indigo-600 transition"
+            >
+              <span>Read Full Entry</span>
+              <span class="text-xl">&rarr;</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- Sidebar Bento Boxes -->
+        <div class="md:col-span-4 flex flex-col gap-6">
+          <!-- Quote Box: Fragments of Thought -->
+          <div
+            class="bg-slate-950 rounded-[40px] p-10 text-white shadow-2xl relative overflow-hidden group cursor-default border border-white/5"
+          >
+            <!-- Background Decor (Nebula Glow) -->
+            <div
+              class="absolute -top-20 -right-20 w-64 h-64 bg-indigo-600/20 rounded-full blur-[100px] group-hover:bg-pink-500/10 transition-all duration-1000"
+            ></div>
+
+            <div class="relative z-10">
+              <!-- Label & Icon -->
+              <div class="flex items-center justify-between mb-12">
+                <h3
+                  class="text-[10px] font-black uppercase tracking-[0.4em] text-indigo-400"
+                >
+                  Fragments of Thought
+                </h3>
+                <!-- Quote Icon SVG -->
+                <svg
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  class="opacity-20"
+                >
+                  <path
+                    d="M14.017 21L14.017 18C14.017 15.2386 16.2556 13 19.017 13H21V21H14.017ZM3 21L3 18C3 15.2386 5.23858 13 8 13H10V21H3ZM10 13C10 9.13401 6.86599 6 3 6V3C8.52285 3 13 7.47715 13 13H10ZM21 13C21 9.13401 17.866 6 14 6V3C19.5228 3 24 7.47715 24 13H21Z"
+                    fill="currentColor"
+                  />
+                </svg>
+              </div>
+
+              <!-- The Quote -->
+              <blockquote class="mb-8">
+                <p
+                  class="font-serif italic text-3xl md:text-4xl leading-snug text-indigo-50 group-hover:text-white transition-colors duration-500"
+                >
+                  "Coding is the only magic where the incantations are written
+                  in
+                  <span class="text-indigo-400">logic</span>, yet the results
+                  feel like the <span class="text-pink-400">stars</span>."
+                </p>
+              </blockquote>
+
+              <!-- Source / Author -->
+              <div class="flex items-center space-x-4">
+                <div class="h-[1px] w-8 bg-indigo-500/30"></div>
+                <span
+                  class="text-[10px] font-bold uppercase tracking-widest text-slate-500 group-hover:text-indigo-300 transition-colors"
+                >
+                  The Digital Archive
+                </span>
+              </div>
+            </div>
+
+            <!-- Bottom Decorative Number -->
+            <div
+              class="absolute bottom-8 right-10 text-slate-900 font-black text-6xl opacity-20 pointer-events-none select-none"
+            >
+              01
+            </div>
+          </div>
+
+          <!-- Latest Snippets Box -->
+          <div
+            class="bg-white rounded-[40px] p-10 border border-slate-100 shadow-sm flex-1"
+          >
+            <h3
+              class="text-[10px] font-black uppercase tracking-[0.2em] mb-8 text-slate-400"
+            >
+              Micro Logs
+            </h3>
+            <ul class="space-y-8">
+              <li class="group cursor-pointer">
+                <p
+                  class="text-[10px] font-bold text-indigo-500 mb-1 tracking-tighter"
+                >
+                  PIXEL ART
+                </p>
+                <h4
+                  class="font-bold text-slate-800 group-hover:text-indigo-600 transition"
+                >
+                  Sprite Animation in Godot
+                </h4>
+              </li>
+              <li class="group cursor-pointer border-t border-slate-50 pt-6">
+                <p
+                  class="text-[10px] font-bold text-indigo-500 mb-1 tracking-tighter"
+                >
+                  ASTRONOMY
+                </p>
+                <h4
+                  class="font-bold text-slate-800 group-hover:text-indigo-600 transition"
+                >
+                  The Void of Boötes
+                </h4>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Secondary Grid (Recent Posts) -->
+      <section class="mt-32">
+        <div class="flex justify-between items-end mb-16 px-4">
+          <h3 class="text-5xl font-extrabold tracking-tighter">
+            Recent <span class="font-serif italic text-indigo-600">Logs.</span>
+          </h3>
+          <div class="h-1 bg-slate-100 flex-1 mx-10 mb-4 hidden md:block"></div>
+          <a
+            href="#"
+            class="text-xs font-black uppercase tracking-widest hover:text-indigo-600 transition"
+            >Explore All</a
+          >
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+          <!-- Mini Card 1 -->
+          <article class="group cursor-pointer px-4">
+            <div
+              class="aspect-square bg-slate-100 rounded-[32px] mb-8 overflow-hidden"
+            >
+              <div
+                class="w-full h-full bg-gradient-to-br from-slate-200 to-slate-300 group-hover:scale-110 transition duration-700"
+              ></div>
+            </div>
+            <h4
+              class="text-2xl font-extrabold leading-tight mb-3 group-hover:text-indigo-600 transition"
+            >
+              Magic Systems in Medieval Fantasy
+            </h4>
+            <p class="text-slate-400 text-sm leading-relaxed">
+              Membangun aturan sihir yang terikat pada hukum geografis dunia
+              nyata.
+            </p>
+          </article>
+
+          <article class="group cursor-pointer px-4">
+            <div
+              class="aspect-square bg-slate-100 rounded-[32px] mb-8 overflow-hidden"
+            >
+              <div
+                class="w-full h-full bg-gradient-to-br from-slate-200 to-slate-300 group-hover:scale-110 transition duration-700"
+              ></div>
+            </div>
+            <h4
+              class="text-2xl font-extrabold leading-tight mb-3 group-hover:text-indigo-600 transition"
+            >
+              Sign Language Recognition (SLR) with PyTorch
+            </h4>
+            <p class="text-slate-400 text-sm leading-relaxed">
+              Implementasi real-time tracking menggunakan MediaPipe dan deep
+              learning.
+            </p>
+          </article>
+
+          <article class="group cursor-pointer px-4">
+            <div
+              class="aspect-square bg-slate-100 rounded-[32px] mb-8 overflow-hidden"
+            >
+              <div
+                class="w-full h-full bg-gradient-to-br from-slate-200 to-slate-300 group-hover:scale-110 transition duration-700"
+              ></div>
+            </div>
+            <h4
+              class="text-2xl font-extrabold leading-tight mb-3 group-hover:text-indigo-600 transition"
+            >
+              Shoegaze Mixing: Layering Reverbs and Fuzz
+            </h4>
+            <p class="text-slate-400 text-sm leading-relaxed">
+              Panduan teknis dalam menciptakan tekstur suara yang "dreamy" tanpa
+              kehilangan kejernihan.
+            </p>
+          </article>
+
+          <!-- Tambahkan mini card lainnya di sini -->
+        </div>
+      </section>
+    </main>
+
+    <footer class="bg-slate-900 text-white py-20 overflow-hidden relative">
+      <div class="container mx-auto px-8 text-center relative z-10">
+        <h2 class="text-2xl font-extrabold tracking-tighter mb-4">
+          BLOG<span class="text-indigo-400">KU.</span>
+        </h2>
+        <p class="text-slate-500 text-xs tracking-widest uppercase mb-10">
+          &copy; 2026 RAIHAN MUFTHAHUL. ALL SYSTEMS OPERATIONAL.
+        </p>
+        <div
+          class="flex justify-center space-x-8 opacity-40 grayscale hover:grayscale-0 transition"
+        >
+          <!-- Ikon-ikon Sosial -->
+          <span class="text-[10px] font-black tracking-widest uppercase"
+            >Github</span
+          >
+          <span class="text-[10px] font-black tracking-widest uppercase"
+            >Spotify</span
+          >
+          <span class="text-[10px] font-black tracking-widest uppercase"
+            >LinkedIn</span
+          >
+        </div>
+      </div>
+      <div
+        class="absolute top-0 left-1/2 -translate-x-1/2 w-full h-[1px] bg-gradient-to-right from-transparent via-white/10 to-transparent"
+      ></div>
+    </footer>
+  </body>
+</html>

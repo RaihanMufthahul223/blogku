@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <!-- Save as: new-post.html -->
+  <body class="bg-[#fbfcfd] font-['Inter'] antialiased">
+    <div class="flex min-h-screen">
+      <!-- Sidebar (Sama) -->
+      <aside
+        class="w-20 lg:w-72 bg-white border-r border-slate-100 p-6 flex flex-col items-center lg:items-start"
+      >
+        <span
+          class="text-xl font-extrabold tracking-tighter text-indigo-950 mb-10"
+          >B<span class="text-indigo-500">K</span></span
+        >
+        <nav class="space-y-4">
+          <a
+            href="dashboard.html"
+            class="p-3 block text-slate-400 hover:text-indigo-600"
+            >&larr; Back</a
+          >
+        </nav>
+      </aside>
+
+      <!-- Main Editor -->
+      <main class="flex-1 p-10 flex flex-col lg:flex-row gap-10">
+        <div class="flex-1">
+          <input
+            type="text"
+            placeholder="Enter post title..."
+            class="w-full text-5xl font-extrabold bg-transparent border-none outline-none placeholder:text-slate-200 text-slate-900 mb-8"
+          />
+
+          <!-- Fake Toolbar -->
+          <div
+            class="flex gap-4 p-4 bg-white border border-slate-100 rounded-2xl mb-6 shadow-sm"
+          >
+            <button class="font-bold text-slate-400 hover:text-indigo-600">
+              B
+            </button>
+            <button class="italic text-slate-400 hover:text-indigo-600">
+              I
+            </button>
+            <button class="underline text-slate-400 hover:text-indigo-600">
+              U
+            </button>
+            <div class="w-[1px] bg-slate-100 mx-2"></div>
+            <button
+              class="text-sm font-bold text-slate-400 hover:text-indigo-600 uppercase"
+            >
+              Link
+            </button>
+            <button
+              class="text-sm font-bold text-slate-400 hover:text-indigo-600 uppercase"
+            >
+              Image
+            </button>
+          </div>
+
+          <textarea
+            placeholder="Start writing your story..."
+            class="w-full h-[500px] bg-transparent border-none outline-none text-lg text-slate-600 leading-relaxed resize-none"
+          ></textarea>
+        </div>
+
+        <!-- Editor Sidebar -->
+        <div class="w-full lg:w-80 space-y-6">
+          <div
+            class="bg-white p-6 rounded-[32px] border border-slate-100 shadow-sm"
+          >
+            <h4
+              class="text-xs font-bold text-slate-400 uppercase tracking-widest mb-6"
+            >
+              Publishing
+            </h4>
+            <div class="space-y-3">
+              <button
+                class="w-full bg-slate-900 text-white py-3 rounded-2xl font-bold"
+              >
+                Publish Now
+              </button>
+              <button
+                class="w-full bg-white border border-slate-100 text-slate-600 py-3 rounded-2xl font-bold hover:bg-slate-50 transition"
+              >
+                Save Draft
+              </button>
+            </div>
+          </div>
+
+          <div
+            class="bg-white p-6 rounded-[32px] border border-slate-100 shadow-sm"
+          >
+            <h4
+              class="text-xs font-bold text-slate-400 uppercase tracking-widest mb-4"
+            >
+              Category
+            </h4>
+            <select
+              class="w-full p-3 bg-slate-50 border border-slate-100 rounded-xl text-sm outline-none"
+            >
+              <option>Technology</option>
+              <option>Music</option>
+              <option>Pixel Art</option>
+            </select>
+          </div>
+
+          <div
+            class="bg-white p-6 rounded-[32px] border border-slate-100 shadow-sm"
+          >
+            <h4
+              class="text-xs font-bold text-slate-400 uppercase tracking-widest mb-4"
+            >
+              Featured Image
+            </h4>
+            <div
+              class="aspect-video bg-slate-50 border-2 border-dashed border-slate-100 rounded-2xl flex items-center justify-center cursor-pointer hover:bg-indigo-50 transition group"
+            >
+              <span
+                class="text-xs font-bold text-slate-300 group-hover:text-indigo-400 uppercase tracking-widest"
+                >+ Upload</span
+              >
+            </div>
+          </div>
+        </div>
+      </main>
+    </div>
+  </body>
+</html>

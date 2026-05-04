@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <!-- Save as: media.html -->
+  <body class="bg-[#fbfcfd] font-['Inter'] antialiased">
+    <div class="flex min-h-screen">
+      <!-- Sidebar (Sama) -->
+      <aside
+        class="w-72 bg-white border-r border-slate-100 p-8 hidden lg:flex flex-col"
+      >
+        <div class="mb-12">
+          <span
+            class="text-2xl font-extrabold tracking-tighter text-indigo-950 uppercase"
+            >BLOG<span class="text-indigo-500">KU</span></span
+          >
+        </div>
+        <nav class="flex-1 space-y-2">
+          <a
+            href="dashboard.html"
+            class="flex items-center space-x-3 text-slate-500 hover:bg-slate-50 px-4 py-3 rounded-2xl font-medium transition"
+            ><span>Dashboard</span></a
+          >
+          <a
+            href="manage-posts.html"
+            class="flex items-center space-x-3 text-slate-500 hover:bg-slate-50 px-4 py-3 rounded-2xl font-medium transition"
+            ><span>Manage Posts</span></a
+          >
+          <a
+            href="#"
+            class="flex items-center space-x-3 bg-indigo-50 text-indigo-600 px-4 py-3 rounded-2xl font-bold transition"
+            ><span>Media Library</span></a
+          >
+        </nav>
+      </aside>
+
+      <!-- Main Content -->
+      <main class="flex-1 p-10">
+        <header class="flex justify-between items-center mb-10">
+          <h2 class="text-3xl font-extrabold text-slate-900">Media Library</h2>
+          <button
+            class="bg-indigo-600 text-white px-8 py-3 rounded-2xl font-bold shadow-lg shadow-indigo-100 hover:bg-indigo-700 transition"
+          >
+            Upload File
+          </button>
+        </header>
+
+        <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-6">
+          <!-- Media Item Loop -->
+          <div
+            class="group relative aspect-square bg-white border border-slate-100 rounded-[32px] overflow-hidden shadow-sm hover:shadow-xl transition-all duration-500 cursor-pointer"
+          >
+            <div class="w-full h-full bg-slate-200"></div>
+            <!-- Placeholder Image -->
+            <div
+              class="absolute inset-0 bg-indigo-900/80 opacity-0 group-hover:opacity-100 transition flex items-center justify-center"
+            >
+              <button
+                class="text-white text-xs font-bold uppercase tracking-widest"
+              >
+                Select
+              </button>
+            </div>
+          </div>
+          <!-- Repeat Items -->
+          <div
+            class="aspect-square bg-slate-100 rounded-[32px] border border-slate-100"
+          ></div>
+          <div
+            class="aspect-square bg-slate-100 rounded-[32px] border border-slate-100"
+          ></div>
+          <div
+            class="aspect-square bg-slate-100 rounded-[32px] border border-slate-100"
+          ></div>
+          <div
+            class="aspect-square bg-slate-100 rounded-[32px] border border-slate-100"
+          ></div>
+        </div>
+      </main>
+    </div>
+  </body>
+</html>
